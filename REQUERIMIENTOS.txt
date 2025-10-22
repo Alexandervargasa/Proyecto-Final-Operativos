@@ -1,0 +1,32 @@
+REQUERIMIENTOS PARA EJECUTAR EL PROYECTO
+-------------------------------------------------
+Sistema operativo: Windows 10 o Windows 11
+
+1️⃣ INSTALAR COMPILADOR C++
+   Opción A - Visual Studio Build Tools (recomendado):
+       Ejecutar PowerShell como Administrador y correr los siguientes comandos:
+
+       Invoke-WebRequest -Uri https://aka.ms/vs/17/release/vs_buildtools.exe -OutFile vs_buildtools.exe
+       Start-Process -FilePath .\vs_buildtools.exe -ArgumentList "--quiet --wait --norestart --nocache --add Microsoft.VisualStudio.Workload.VCTools --add Microsoft.VisualStudio.Component.VC.Tools.x86.x64 --includeRecommended" -Verb RunAs
+
+   Opción B - MinGW (alternativa ligera):
+       winget install -e --id=GCC.Mingw-w64
+       Verificar con: g++ --version
+
+2️⃣ INSTALAR CMAKE
+   winget install Kitware.CMake
+
+3️⃣ (Opcional) Instalar Visual Studio Code
+   winget install Microsoft.VisualStudioCode
+
+4️⃣ PARA COMPILAR Y EJECUTAR
+   - Abrir terminal o PowerShell en la carpeta del proyecto
+   - Ejecutar los siguientes comandos:
+
+       mkdir build
+       cd build
+       cmake ..
+       cmake --build .
+       ./Debug/kernel_sim.exe
+
+-------------------------------------------------
