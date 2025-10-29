@@ -95,6 +95,7 @@ void CLI::run() {
                     memory_.access(page);
                 std::cout << "----------------------------------------\n";
                 std::cout << "✅ Simulación de memoria completada.\n";
+                memory_.print_stats();  // ✅ Muestra estadísticas al final
             } else {
                 std::cout << "⚠️  Uso correcto: mem <frames> <p1 p2 ...>\n";
             }
