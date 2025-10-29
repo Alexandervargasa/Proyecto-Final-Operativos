@@ -1,6 +1,6 @@
-^C:\USERS\SIMON\DOWNLOADS\KERNEL-SIM-FINAL\BUILD\CMAKEFILES\9D6134ADB493CBCE9AB5ECF9F42CB0DF\GENERATE.STAMP.RULE
+^C:\USERS\GTECH\DOCUMENTS\DESKTOP\PROYECTO-FINAL-OPERATIVOS\BUILD\CMAKEFILES\7FEFE8D5E2A02F03837481BF14E78D87\GENERATE.STAMP.RULE
 setlocal
-"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/SIMON/Downloads/kernel-sim-final -BC:/Users/SIMON/Downloads/kernel-sim-final/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/SIMON/Downloads/kernel-sim-final/build/kernel_sim.sln
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/gtech/Documents/Desktop/Proyecto-Final-Operativos -BC:/Users/gtech/Documents/Desktop/Proyecto-Final-Operativos/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/gtech/Documents/Desktop/Proyecto-Final-Operativos/build/kernel_sim.sln
 if %errorlevel% neq 0 goto :cmEnd
 :cmEnd
 endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
