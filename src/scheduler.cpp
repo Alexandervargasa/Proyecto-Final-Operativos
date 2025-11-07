@@ -13,9 +13,9 @@ void Scheduler::add_process(const Process &p) {
 void Scheduler::run(SchedulerAlgo algo) {
     std::cout << "\n========================================\n";
     if (algo == SchedulerAlgo::RR)
-        std::cout << "🔹 Starting Round Robin Scheduling (Quantum = " << quantum_ << ")\n";
+        std::cout << "Starting Round Robin Scheduling (Quantum = " << quantum_ << ")\n";
     else
-        std::cout << "🔹 Starting Shortest Job First Scheduling\n";
+        std::cout << "Starting Shortest Job First Scheduling\n";
     std::cout << "========================================\n";
 
     int total_processes = queue_.size();
@@ -30,7 +30,7 @@ void Scheduler::run(SchedulerAlgo algo) {
             q.pop_front();
             int run = std::min(quantum_, p.remaining);
 
-            std::cout << "⏱️  CPU time " << t 
+            std::cout << "CPU time " << t
                       << ": Process " << p.pid 
                       << " running for " << run 
                       << " units (remaining " << p.remaining - run << ")\n";
@@ -42,7 +42,7 @@ void Scheduler::run(SchedulerAlgo algo) {
                 q.push_back(p);
             else {
                 finished++;
-                std::cout << "✅ Process " << p.pid << " finished at time " << t << "\n";
+                std::cout << "Process " << p.pid << " finished at time " << t << "\n";
             }
         }
         total_time = t;
@@ -56,24 +56,24 @@ void Scheduler::run(SchedulerAlgo algo) {
             Process p = *it;
             pool.erase(it);
 
-            std::cout << "⏱️  CPU time " << t 
+            std::cout << "CPU time " << t
                       << ": Process " << p.pid 
                       << " (burst " << p.burst << ") starts execution\n";
 
             t += p.burst;
             finished++;
-            std::cout << "✅ Process " << p.pid << " finished at time " << t << "\n";
+            std::cout << "Process " << p.pid << " finished at time " << t << "\n";
         }
         total_time = t;
     }
 
     std::cout << "----------------------------------------\n";
-    std::cout << "📊 [Estadísticas de Planificación]\n";
+    std::cout << "[Estadisticas de Planificacion]\n";
     std::cout << "  Total de procesos    : " << total_processes << "\n";
     std::cout << "  Procesos completados : " << finished << "\n";
     std::cout << "  Tiempo total de CPU  : " << total_time << " unidades\n";
     std::cout << "----------------------------------------\n";
-    std::cout << "✅ Scheduling completed (" 
+    std::cout << "Scheduling completed ("
               << (algo == SchedulerAlgo::RR ? "Round Robin" : "Shortest Job First") 
               << ")\n";
     std::cout << "========================================\n\n";

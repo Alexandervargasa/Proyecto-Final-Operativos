@@ -1,0 +1,11 @@
+# Ejemplo 3: Alta carga con prioridades
+> iostart
+> iojob printer 9 150 40
+> iojob disk 2 80 25
+> iojob printer 10 200 60
+> iojob network 5 100 30
+> iojob disk 7 120 35
+> ioqueue
+> # Ver como se procesan por prioridad
+> iostats
+> iostop

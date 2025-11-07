@@ -1,0 +1,18 @@
+
+# Script de prueba para planificación de disco
+# Formato: disk <posicion_inicial> <cilindros...>
+
+# Prueba 1: Caso clásico del libro de sistemas operativos
+# Cabezal inicial en 50, solicitudes: 82, 170, 43, 140, 24, 16, 190
+disk 50 82 170 43 140 24 16 190
+
+# Prueba 2: Caso con solicitudes cercanas
+disk 100 98 183 37 122 14 124 65 67
+
+# Prueba 3: Caso con solicitudes dispersas
+disk 53 98 183 37 122 14 124 65 67 199
+
+# Prueba individual de cada algoritmo
+diskrun fcfs 50 82 170 43 140 24 16 190
+diskrun sstf 50 82 170 43 140 24 16 190
+diskrun scan 50 82 170 43 140 24 16 190

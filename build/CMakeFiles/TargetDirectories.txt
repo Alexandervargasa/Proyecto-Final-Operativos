@@ -1,3 +1,4 @@
-C:/Users/gtech/Documents/Desktop/Proyecto-Final-Operativos/build/CMakeFiles/kernel_sim.dir
-C:/Users/gtech/Documents/Desktop/Proyecto-Final-Operativos/build/CMakeFiles/ALL_BUILD.dir
-C:/Users/gtech/Documents/Desktop/Proyecto-Final-Operativos/build/CMakeFiles/ZERO_CHECK.dir
+D:/ProyectosU/SO/Proyecto-Final-Operativos/build/CMakeFiles/kernel_sim.dir
+D:/ProyectosU/SO/Proyecto-Final-Operativos/build/CMakeFiles/kill_kernel_sim.dir
+D:/ProyectosU/SO/Proyecto-Final-Operativos/build/CMakeFiles/ALL_BUILD.dir
+D:/ProyectosU/SO/Proyecto-Final-Operativos/build/CMakeFiles/ZERO_CHECK.dir

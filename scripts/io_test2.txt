@@ -1,0 +1,10 @@
+# Ejemplo 2: Buffer compartido
+> iostart
+> buffer write 100
+> buffer write 200
+> buffer write 300
+> buffer status
+> buffer read
+> buffer read
+> buffer status
+> iostop

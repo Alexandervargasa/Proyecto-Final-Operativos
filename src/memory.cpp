@@ -20,13 +20,13 @@ bool Memory::access(int page) {
 
     // Si la página ya está cargada → HIT
     if (std::find(pages_.begin(), pages_.end(), page) != pages_.end()) {
-        std::cout << "✅ HIT (already in memory)\n";
+        std::cout << "HIT (already in memory)\n";
         hits_++;
         return true;
     }
 
     // Si no está cargada → MISS
-    std::cout << "❌ MISS (page fault)\n";
+    std::cout << "MISS (page fault)\n";
     misses_++;
 
     // Si hay espacio libre, solo agrega
@@ -35,10 +35,10 @@ bool Memory::access(int page) {
     } else {
         // Si no hay espacio, aplica el algoritmo de reemplazo
         if (algo_ == PageAlgo::FIFO) {
-            std::cout << "🔄 Replacing oldest page " << pages_.front() << " (FIFO)\n";
+            std::cout << "Replacing oldest page " << pages_.front() << " (FIFO)\n";
             pages_.erase(pages_.begin());
         } else {
-            std::cout << "🔄 Replacing least recently used page (LRU)\n";
+            std::cout << "Replacing least recently used page (LRU)\n";
             pages_.erase(pages_.begin());
         }
         pages_.push_back(page);
@@ -50,7 +50,7 @@ bool Memory::access(int page) {
 void Memory::print_stats() const {
     double hit_rate = total_accesses_ ? (100.0 * hits_ / total_accesses_) : 0.0;
 
-    std::cout << "\n📊 [Estadísticas de Memoria]\n";
+    std::cout << "\n[Estadisticas de Memoria]\n";
     std::cout << "----------------------------------------\n";
     std::cout << "  Accesos totales : " << total_accesses_ << "\n";
     std::cout << "  Hits            : " << hits_ << "\n";

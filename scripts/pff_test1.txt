@@ -1,0 +1,4 @@
+# Ejemplo 1: Configuración básica
+> pff init 3 2 6 0.5 0.1 10
+> pff run 1 2 3 4 5 6 1 2 3 4 5 6
+> pff stats

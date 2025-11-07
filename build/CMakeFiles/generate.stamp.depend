@@ -26,6 +26,9 @@ C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeSystemSpecificInitialize.cma
 C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeTestCXXCompiler.cmake
 C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeTestCompilerCommon.cmake
 C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeTestRCCompiler.cmake
+C:/Program Files/CMake/share/cmake-4.1/Modules/CheckCXXSourceCompiles.cmake
+C:/Program Files/CMake/share/cmake-4.1/Modules/CheckIncludeFileCXX.cmake
+C:/Program Files/CMake/share/cmake-4.1/Modules/CheckLibraryExists.cmake
 C:/Program Files/CMake/share/cmake-4.1/Modules/Compiler/ADSP-DetermineCompiler.cmake
 C:/Program Files/CMake/share/cmake-4.1/Modules/Compiler/ARMCC-DetermineCompiler.cmake
 C:/Program Files/CMake/share/cmake-4.1/Modules/Compiler/ARMClang-DetermineCompiler.cmake
@@ -71,10 +74,14 @@ C:/Program Files/CMake/share/cmake-4.1/Modules/Compiler/XL-CXX-DetermineCompiler
 C:/Program Files/CMake/share/cmake-4.1/Modules/Compiler/XLClang-CXX-DetermineCompiler.cmake
 C:/Program Files/CMake/share/cmake-4.1/Modules/Compiler/zOS-CXX-DetermineCompiler.cmake
 C:/Program Files/CMake/share/cmake-4.1/Modules/CompilerId/VS-10.vcxproj.in
+C:/Program Files/CMake/share/cmake-4.1/Modules/FindPackageHandleStandardArgs.cmake
+C:/Program Files/CMake/share/cmake-4.1/Modules/FindPackageMessage.cmake
+C:/Program Files/CMake/share/cmake-4.1/Modules/FindThreads.cmake
 C:/Program Files/CMake/share/cmake-4.1/Modules/Internal/CMakeCXXLinkerInformation.cmake
 C:/Program Files/CMake/share/cmake-4.1/Modules/Internal/CMakeCommonLinkerInformation.cmake
 C:/Program Files/CMake/share/cmake-4.1/Modules/Internal/CMakeDetermineLinkerId.cmake
 C:/Program Files/CMake/share/cmake-4.1/Modules/Internal/CMakeInspectCXXLinker.cmake
+C:/Program Files/CMake/share/cmake-4.1/Modules/Internal/CheckSourceCompiles.cmake
 C:/Program Files/CMake/share/cmake-4.1/Modules/Internal/FeatureTesting.cmake
 C:/Program Files/CMake/share/cmake-4.1/Modules/Linker/MSVC-CXX.cmake
 C:/Program Files/CMake/share/cmake-4.1/Modules/Linker/MSVC.cmake
@@ -86,7 +93,7 @@ C:/Program Files/CMake/share/cmake-4.1/Modules/Platform/Windows-MSVC-CXX.cmake
 C:/Program Files/CMake/share/cmake-4.1/Modules/Platform/Windows-MSVC.cmake
 C:/Program Files/CMake/share/cmake-4.1/Modules/Platform/Windows.cmake
 C:/Program Files/CMake/share/cmake-4.1/Modules/Platform/WindowsPaths.cmake
-C:/Users/gtech/Documents/Desktop/Proyecto-Final-Operativos/CMakeLists.txt
-C:/Users/gtech/Documents/Desktop/Proyecto-Final-Operativos/build/CMakeFiles/4.1.2/CMakeCXXCompiler.cmake
-C:/Users/gtech/Documents/Desktop/Proyecto-Final-Operativos/build/CMakeFiles/4.1.2/CMakeRCCompiler.cmake
-C:/Users/gtech/Documents/Desktop/Proyecto-Final-Operativos/build/CMakeFiles/4.1.2/CMakeSystem.cmake
+D:/ProyectosU/SO/Proyecto-Final-Operativos/CMakeLists.txt
+D:/ProyectosU/SO/Proyecto-Final-Operativos/build/CMakeFiles/4.1.2/CMakeCXXCompiler.cmake
+D:/ProyectosU/SO/Proyecto-Final-Operativos/build/CMakeFiles/4.1.2/CMakeRCCompiler.cmake
+D:/ProyectosU/SO/Proyecto-Final-Operativos/build/CMakeFiles/4.1.2/CMakeSystem.cmake

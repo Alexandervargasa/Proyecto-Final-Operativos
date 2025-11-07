@@ -1,0 +1,22 @@
+^D:\PROYECTOSU\SO\PROYECTO-FINAL-OPERATIVOS\BUILD\CMAKEFILES\C4155ACFDB8B4D4E492DDCF3001287DD\KILL_KERNEL_SIM.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E echo "Intentando cerrar kernel_sim.exe..."
+if %errorlevel% neq 0 goto :cmEnd
+taskkill /F /IM kernel_sim.exe >NUL 2>&1 || exit 0
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^D:\PROYECTOSU\SO\PROYECTO-FINAL-OPERATIVOS\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SD:/ProyectosU/SO/Proyecto-Final-Operativos -BD:/ProyectosU/SO/Proyecto-Final-Operativos/build --check-stamp-file D:/ProyectosU/SO/Proyecto-Final-Operativos/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

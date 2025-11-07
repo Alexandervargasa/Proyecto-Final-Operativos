@@ -1,0 +1,9 @@
+# Ejemplo 1: Simulación básica
+> iostart
+> iojob printer 5 100 50
+> iojob disk 8 200 30
+> iojob network 3 50 20
+> ioqueue
+> # Esperar ~2 segundos
+> iostats
+> iostop

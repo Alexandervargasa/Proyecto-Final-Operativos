@@ -1,25 +1,31 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <ItemGroup>
-    <ClCompile Include="C:\Users\gtech\Documents\Desktop\Proyecto-Final-Operativos\src\cli.cpp">
+    <ClCompile Include="D:\ProyectosU\SO\Proyecto-Final-Operativos\src\cli.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="C:\Users\gtech\Documents\Desktop\Proyecto-Final-Operativos\src\main.cpp">
+    <ClCompile Include="D:\ProyectosU\SO\Proyecto-Final-Operativos\src\disk.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="C:\Users\gtech\Documents\Desktop\Proyecto-Final-Operativos\src\memory.cpp">
+    <ClCompile Include="D:\ProyectosU\SO\Proyecto-Final-Operativos\src\main.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="C:\Users\gtech\Documents\Desktop\Proyecto-Final-Operativos\src\scheduler.cpp">
+    <ClCompile Include="D:\ProyectosU\SO\Proyecto-Final-Operativos\src\memory.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\ProyectosU\SO\Proyecto-Final-Operativos\src\scheduler.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\ProyectosU\SO\Proyecto-Final-Operativos\src\sync.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
-    <CustomBuild Include="C:\Users\gtech\Documents\Desktop\Proyecto-Final-Operativos\CMakeLists.txt" />
+    <CustomBuild Include="D:\ProyectosU\SO\Proyecto-Final-Operativos\CMakeLists.txt" />
   </ItemGroup>
   <ItemGroup>
     <Filter Include="Source Files">
-      <UniqueIdentifier>{5C602984-C418-37EE-8521-A2A8775B2E76}</UniqueIdentifier>
+      <UniqueIdentifier>{390AD0B8-520C-393C-A9B6-10EEC091B92C}</UniqueIdentifier>
     </Filter>
   </ItemGroup>
 </Project>

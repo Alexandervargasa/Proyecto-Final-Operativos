@@ -1,0 +1,49 @@
+# Scripts de prueba para módulo de Sincronización
+
+# ======================================
+# CENA DE LOS FILÓSOFOS
+# ======================================
+# Formato: philosophers <num_filosofos> <segundos>
+
+# Prueba 1: 5 filósofos clásicos (10 segundos)
+philosophers 5 10
+
+# Prueba 2: 3 filósofos (más probable deadlock con solución)
+philosophers 3 8
+
+# Prueba 3: 7 filósofos (mayor concurrencia)
+philosophers 7 15
+
+# ======================================
+# PRODUCTOR-CONSUMIDOR
+# ======================================
+# Formato: prodcons <productores> <consumidores> <buffer_size> <segundos>
+
+# Prueba 1: Balance igual (2 productores, 2 consumidores, buffer de 5)
+prodcons 2 2 5 10
+
+# Prueba 2: Más productores (3 productores, 1 consumidor, buffer pequeño)
+prodcons 3 1 3 10
+
+# Prueba 3: Más consumidores (1 productor, 3 consumidores, buffer mediano)
+prodcons 1 3 5 10
+
+# Prueba 4: Alta concurrencia (5 productores, 5 consumidores, buffer grande)
+prodcons 5 5 10 15
+
+# ======================================
+# LECTORES-ESCRITORES
+# ======================================
+# Formato: readwrite <lectores> <escritores> <segundos>
+
+# Prueba 1: Balance igual (3 lectores, 2 escritores)
+readwrite 3 2 10
+
+# Prueba 2: Más lectores (5 lectores, 1 escritor)
+readwrite 5 1 10
+
+# Prueba 3: Más escritores (2 lectores, 4 escritores)
+readwrite 2 4 10
+
+# Prueba 4: Alta concurrencia (6 lectores, 3 escritores)
+readwrite 6 3 15

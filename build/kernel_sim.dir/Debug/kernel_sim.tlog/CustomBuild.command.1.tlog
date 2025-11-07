@@ -1,6 +1,6 @@
-^C:\USERS\GTECH\DOCUMENTS\DESKTOP\PROYECTO-FINAL-OPERATIVOS\CMAKELISTS.TXT
+^D:\PROYECTOSU\SO\PROYECTO-FINAL-OPERATIVOS\CMAKELISTS.TXT
 setlocal
-"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/gtech/Documents/Desktop/Proyecto-Final-Operativos -BC:/Users/gtech/Documents/Desktop/Proyecto-Final-Operativos/build --check-stamp-file C:/Users/gtech/Documents/Desktop/Proyecto-Final-Operativos/build/CMakeFiles/generate.stamp
+"C:\Program Files\CMake\bin\cmake.exe" -SD:/ProyectosU/SO/Proyecto-Final-Operativos -BD:/ProyectosU/SO/Proyecto-Final-Operativos/build --check-stamp-file D:/ProyectosU/SO/Proyecto-Final-Operativos/build/CMakeFiles/generate.stamp
 if %errorlevel% neq 0 goto :cmEnd
 :cmEnd
 endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone

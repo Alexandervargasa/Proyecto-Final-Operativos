@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="D:\ProyectosU\SO\Proyecto-Final-Operativos\build\CMakeFiles\c4155acfdb8b4d4e492ddcf3001287dd\kill_kernel_sim.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\ProyectosU\SO\Proyecto-Final-Operativos\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="D:\ProyectosU\SO\Proyecto-Final-Operativos\build\CMakeFiles\kill_kernel_sim" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{44413CFA-2CD5-3938-941A-6E5F2F65B647}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
